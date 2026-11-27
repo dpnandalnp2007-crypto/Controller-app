@@ -340,9 +340,10 @@ Bluetooth SPP, JSON packets, or a second simultaneous controller.
 1. Flutter version and first test phone?
 2. Confirm the E-STOP and HEARTBEAT payload lengths in `sketch_nov22a`.
 3. Confirm the deliberate OFF → ON recovery path is what the firmware does.
-4. Android first, or iOS first?
+4. Check which of the following is giving better latency the IOS or Android?
 5. Is the event outdoors on all four surfaces in one run, or is the fire
    section a separate stage?
+6. And kindly share advice if there anything we can upgrade and make the app very handy and useful...?
 
 **Next step**
 
